@@ -10,6 +10,8 @@
 
     DevToDev_levelUp(double level)
 
+    DevToDev_customEvent(String customEvent)
+
     DevToDev_inAppPurchase(
         String purchaseId,        // unique purchase Id (max. 32 symbols)
         String purchaseType,      // purchase type or group (max. 96 symbols)
