@@ -1,5 +1,5 @@
 
-    DevToDev_startProgressionEvent(
+    DevToDev_progressionEvent(
         string locationName,
         real spentTime,
         real spentDot,
