@@ -5,8 +5,10 @@
         real spentDot,
         real spentBomb,
         real spentPaint,
-        real moreTurns,
-        real openBoxes,
+        real spentTurns,
+        real spentMoreTurns,
+        real spentOpenBoxes,
+        real spentEP,
         real earnedCoins)
 
     DevToDev_levelUp(double level)
