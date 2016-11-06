@@ -1,7 +1,7 @@
 
     DevToDev_progressionEvent(
         string locationName,
-        real spentTime,
+        real spentTime,                // seconds, integer
         real spentDot,
         real spentBomb,
         real spentPaint,
