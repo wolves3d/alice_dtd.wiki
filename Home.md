@@ -7,8 +7,7 @@
         real spentPaint,
         real moreTurns,
         real openBoxes,
-        real earnedCoins,
-        string data)
+        real earnedCoins)
 
     DevToDev_levelUp(double level)
 
