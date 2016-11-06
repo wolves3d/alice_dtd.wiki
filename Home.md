@@ -1,11 +1,13 @@
 
     DevToDev_startProgressionEvent(
         string locationName,
-        real number,
-        real EP,
-        string time,
-        real stars,
-        real l_stars,
+        real spentTime,
+        real spentDot,
+        real spentBomb,
+        real spentPaint,
+        real moreTurns,
+        real openBoxes,
+        real earnedCoins,
         string data)
 
     DevToDev_levelUp(double level)
