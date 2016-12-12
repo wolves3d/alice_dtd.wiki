@@ -23,7 +23,7 @@
         String purchaseCurrency); // currency name (max. 24 symbols)
 
 
- DevToDev_realPayment(
+    DevToDev_realPayment(
         String paymentId,             // transaction ID
         double inAppPrice,            // product price (in user's currency)
         String inAppName,             // product name
