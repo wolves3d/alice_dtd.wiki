@@ -13,6 +13,8 @@
 
     DevToDev_levelUp(double level)
 
+    DevToDev_tutorialCompleted(double tutorialStep)
+
     DevToDev_customEvent(String customEvent)
 
     DevToDev_inAppPurchase(
