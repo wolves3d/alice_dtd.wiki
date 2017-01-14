@@ -9,7 +9,10 @@
         real spentMoreTurns,
         real spentOpenBoxes,
         real spentEP,
-        real earnedCoins)
+        real earnedCoins,
+        real spentCoins,
+        real success,
+        real difficulty)
 
     DevToDev_levelUp(double level)
 
