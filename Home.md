@@ -12,7 +12,8 @@
         real earnedCoins,
         real spentCoins,
         real success,
-        real difficulty)
+        real difficulty,
+        real playHour)
 
     DevToDev_levelUp(double level)
 
