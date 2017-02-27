@@ -8,12 +8,12 @@
         real spentTurns,
         real spentMoreTurns,
         real spentOpenBoxes,
-        real spentEP,
-        real earnedCoins,
-        real spentCoins,
         real success,
         real difficulty,
-        real playHour)
+        real playHour,
+        real coinsSpentProgress,
+        real coinsSpentFinal,
+        real coinsBalance)
 
     DevToDev_levelUp(double level)
 
