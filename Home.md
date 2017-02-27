@@ -12,7 +12,7 @@
         real difficulty,
         real playHour,
         real coinsSpentProgress,
-        real coinsSpentFinal,
+        real coinsSpentFinal,          // this will be sended only on (success > 0.5f)
         real coinsBalance)
 
     DevToDev_levelUp(double level)
