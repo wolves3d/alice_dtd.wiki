@@ -34,3 +34,12 @@
         double inAppPrice,            // product price (in user's currency)
         String inAppName,             // product name
         String inAppCurrencyISOCode); // transaction currency (ISO 4217 format)
+
+    DevToDev_setUserInfo(
+        real gender,                  // 0 - female, 1 - male
+        string name,                  // name
+        real ageRange,                // age range (one number)
+        real id,                      // user id (number)
+        string locale,                // locale
+	string email,                 // email
+        real moneySpent);             // moneySpent
