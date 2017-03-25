@@ -41,5 +41,5 @@
         real ageRange,                // age range (one number)
         real id,                      // user id (number)
         string locale,                // locale
-	string email,                 // email
+        string email,                 // email
         real moneySpent);             // moneySpent
