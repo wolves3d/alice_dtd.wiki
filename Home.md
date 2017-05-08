@@ -29,11 +29,14 @@
         String purchaseCurrency); // currency name (max. 24 symbols)
 
 
-    DevToDev_realPayment(
+    DevToDev_verifyPayment(
         String paymentId,             // transaction ID
         double inAppPrice,            // product price (in user's currency)
         String inAppName,             // product name
-        String inAppCurrencyISOCode); // transaction currency (ISO 4217 format)
+        String inAppCurrencyISOCode,  // transaction currency (ISO 4217 format)
+        String receipt,
+        String signature,
+        String publicKey);
 
     DevToDev_setUserInfo(
         string gender,                // "male", else female
