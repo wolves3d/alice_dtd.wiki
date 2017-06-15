@@ -42,7 +42,7 @@
         string gender,                // "male", else female
         string name,                  // name
         real ageRange,                // age range (one number)
-        real id,                      // user id (number)
+        string fb-id,                 // facebook id (as string)
         string locale,                // locale
         string email,                 // email
         real moneySpent);             // moneySpent
