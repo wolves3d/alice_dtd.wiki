@@ -46,3 +46,13 @@
         string locale,                // locale
         string email,                 // email
         real moneySpent);             // moneySpent
+
+----------------------------
+
+    adjustEvent(string eventCode);
+	
+    adjustIAP(
+        string eventCode,
+        real sum,
+        String currency);
+	
