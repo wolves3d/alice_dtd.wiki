@@ -49,9 +49,9 @@
 
 ----------------------------
 
-    adjustEvent(string eventCode);
+    Adjust_even(string eventCode);
 	
-    adjustIAP(
+    Adjust_IAP(
         string eventCode,
         real sum,
         String currency);
