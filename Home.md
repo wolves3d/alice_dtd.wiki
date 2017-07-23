@@ -49,7 +49,7 @@
 
 ----------------------------
 
-    Adjust_even(string eventCode);
+    Adjust_event(string eventCode);
 	
     Adjust_IAP(
         string eventCode,
